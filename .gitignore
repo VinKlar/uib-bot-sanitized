@@ -1,0 +1,19 @@
+/.env
+/.venv
+users/users.json
+cache/file_tokens.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+~$*.xlsx
+
+# Локальные данные расписаний и пользователей
+/scheduler/jsons/
+/scheduler/xls/
+/scheduler/*.xls
+/scheduler/*.xlsx
+/users/
+.env
+__pycache__/
+*.pyc
